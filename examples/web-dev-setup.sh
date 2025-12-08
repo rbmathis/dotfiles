@@ -47,7 +47,6 @@ extensions=(
   # Utilities
   "wix.vscode-import-cost"              # Import cost indicator
   "christian-kohler.path-intellisense"  # Path autocomplete
-  "CoenraadS.bracket-pair-colorizer-2"  # Bracket colorization
 )
 
 # Web development VS Code settings
@@ -62,6 +61,7 @@ extensions=(
 #     },
 #     "editor.tabSize": 2,
 #     "editor.wordWrap": "on",
+#     "editor.bracketPairColorization.enabled": True,  # Native bracket colorization
 #     
 #     # Files
 #     "files.associations": {

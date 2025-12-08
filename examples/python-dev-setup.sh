@@ -26,9 +26,6 @@ extensions=(
   "ms-toolsai.jupyter-keymap"           # Jupyter keybindings
   "ms-toolsai.jupyter-renderers"        # Jupyter renderers
   
-  # Data science
-  "ms-python.vscode-pylance"            # Enhanced IntelliSense
-  
   # Documentation
   "njpwerner.autodocstring"             # Auto-generate docstrings
   
