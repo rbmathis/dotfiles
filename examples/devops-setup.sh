@@ -49,40 +49,41 @@ extensions=(
 )
 
 # DevOps VS Code settings
-settings = {
-    # Editor
-    "editor.formatOnSave": True,
-    "editor.renderWhitespace": "boundary",
-    "editor.rulers": [80, 120],
-    
-    # Files
-    "files.associations": {
-        "*.yaml": "yaml",
-        "*.yml": "yaml",
-        "Dockerfile*": "dockerfile",
-        "*.tf": "terraform",
-        "*.tfvars": "terraform"
-    },
-    "files.trimTrailingWhitespace": True,
-    "files.insertFinalNewline": True,
-    
-    # Terminal
-    "terminal.integrated.defaultProfile.linux": "bash",
-    
-    # YAML
-    "yaml.schemas": {
-        "https://json.schemastore.org/github-workflow.json": ".github/workflows/*.yml",
-        "https://json.schemastore.org/kustomization.json": "kustomization.yaml",
-        "https://json.schemastore.org/chart.json": "Chart.yaml"
-    },
-    
-    # Docker
-    "docker.languageserver.formatter.ignoreMultilineInstructions": True,
-    
-    # Terraform
-    "terraform.languageServer.enable": True,
-    "terraform.experimentalFeatures.validateOnSave": True
-}
+# Add these to the Python section in install.sh where settings are defined:
+# settings = {
+#     # Editor
+#     "editor.formatOnSave": True,
+#     "editor.renderWhitespace": "boundary",
+#     "editor.rulers": [80, 120],
+#     
+#     # Files
+#     "files.associations": {
+#         "*.yaml": "yaml",
+#         "*.yml": "yaml",
+#         "Dockerfile*": "dockerfile",
+#         "*.tf": "terraform",
+#         "*.tfvars": "terraform"
+#     },
+#     "files.trimTrailingWhitespace": True,
+#     "files.insertFinalNewline": True,
+#     
+#     # Terminal
+#     "terminal.integrated.defaultProfile.linux": "bash",
+#     
+#     # YAML
+#     "yaml.schemas": {
+#         "https://json.schemastore.org/github-workflow.json": ".github/workflows/*.yml",
+#         "https://json.schemastore.org/kustomization.json": "kustomization.yaml",
+#         "https://json.schemastore.org/chart.json": "Chart.yaml"
+#     },
+#     
+#     # Docker
+#     "docker.languageserver.formatter.ignoreMultilineInstructions": True,
+#     
+#     # Terraform
+#     "terraform.languageServer.enable": True,
+#     "terraform.experimentalFeatures.validateOnSave": True
+# }
 
 # DevOps tools installation
 log_info "Installing DevOps and cloud tools..."

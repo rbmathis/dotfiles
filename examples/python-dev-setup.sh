@@ -39,30 +39,31 @@ extensions=(
 )
 
 # Python-specific VS Code settings
-settings = {
-    # Editor
-    "editor.formatOnSave": True,
-    "editor.codeActionsOnSave": {
-        "source.organizeImports": True
-    },
-    
-    # Python
-    "python.defaultInterpreterPath": "/usr/bin/python3",
-    "python.formatting.provider": "black",
-    "python.linting.enabled": True,
-    "python.linting.flake8Enabled": True,
-    "python.linting.pylintEnabled": False,
-    "python.testing.pytestEnabled": True,
-    "python.testing.unittestEnabled": False,
-    
-    # Jupyter
-    "jupyter.askForKernelRestart": False,
-    
-    # Terminal
-    "terminal.integrated.env.linux": {
-        "PYTHONDONTWRITEBYTECODE": "1"
-    }
-}
+# Add these to the Python section in install.sh where settings are defined:
+# settings = {
+#     # Editor
+#     "editor.formatOnSave": True,
+#     "editor.codeActionsOnSave": {
+#         "source.organizeImports": True
+#     },
+#     
+#     # Python
+#     "python.defaultInterpreterPath": "/usr/bin/python3",
+#     "python.formatting.provider": "black",
+#     "python.linting.enabled": True,
+#     "python.linting.flake8Enabled": True,
+#     "python.linting.pylintEnabled": False,
+#     "python.testing.pytestEnabled": True,
+#     "python.testing.unittestEnabled": False,
+#     
+#     # Jupyter
+#     "jupyter.askForKernelRestart": False,
+#     
+#     # Terminal
+#     "terminal.integrated.env.linux": {
+#         "PYTHONDONTWRITEBYTECODE": "1"
+#     }
+# }
 
 # Python tool installations
 log_info "Installing Python development tools..."

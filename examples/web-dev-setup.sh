@@ -51,52 +51,53 @@ extensions=(
 )
 
 # Web development VS Code settings
-settings = {
-    # Editor
-    "editor.formatOnSave": True,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.codeActionsOnSave": {
-        "source.fixAll.eslint": True,
-        "source.organizeImports": True
-    },
-    "editor.tabSize": 2,
-    "editor.wordWrap": "on",
-    
-    # Files
-    "files.associations": {
-        "*.jsx": "javascriptreact",
-        "*.tsx": "typescriptreact"
-    },
-    "files.exclude": {
-        "**/node_modules": True,
-        "**/dist": True,
-        "**/.next": True
-    },
-    
-    # ESLint
-    "eslint.validate": [
-        "javascript",
-        "javascriptreact",
-        "typescript",
-        "typescriptreact",
-        "vue"
-    ],
-    
-    # Prettier
-    "prettier.singleQuote": True,
-    "prettier.trailingComma": "es5",
-    "prettier.semi": True,
-    
-    # TypeScript
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    "javascript.updateImportsOnFileMove.enabled": "always",
-    
-    # Emmet
-    "emmet.includeLanguages": {
-        "javascript": "javascriptreact",
-        "typescript": "typescriptreact"
-    }
-}
+# Add these to the Python section in install.sh where settings are defined:
+# settings = {
+#     # Editor
+#     "editor.formatOnSave": True,
+#     "editor.defaultFormatter": "esbenp.prettier-vscode",
+#     "editor.codeActionsOnSave": {
+#         "source.fixAll.eslint": True,
+#         "source.organizeImports": True
+#     },
+#     "editor.tabSize": 2,
+#     "editor.wordWrap": "on",
+#     
+#     # Files
+#     "files.associations": {
+#         "*.jsx": "javascriptreact",
+#         "*.tsx": "typescriptreact"
+#     },
+#     "files.exclude": {
+#         "**/node_modules": True,
+#         "**/dist": True,
+#         "**/.next": True
+#     },
+#     
+#     # ESLint
+#     "eslint.validate": [
+#         "javascript",
+#         "javascriptreact",
+#         "typescript",
+#         "typescriptreact",
+#         "vue"
+#     ],
+#     
+#     # Prettier
+#     "prettier.singleQuote": True,
+#     "prettier.trailingComma": "es5",
+#     "prettier.semi": True,
+#     
+#     # TypeScript
+#     "typescript.updateImportsOnFileMove.enabled": "always",
+#     "javascript.updateImportsOnFileMove.enabled": "always",
+#     
+#     # Emmet
+#     "emmet.includeLanguages": {
+#         "javascript": "javascriptreact",
+#         "typescript": "typescriptreact"
+#     }
+# }
 
 # Node.js and web development tools
 log_info "Installing Node.js and web development tools..."
